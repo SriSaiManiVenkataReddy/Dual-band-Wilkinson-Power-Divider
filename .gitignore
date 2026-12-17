@@ -1,0 +1,6 @@
+*.aedtresults/
+*.lock
+*.log
+*.asv
+*.mat
+__pycache__/
